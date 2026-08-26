@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preload" href="../assets/fonts/GeistVF.woff2" as="font" crossorigin="" type="font/woff2">
+<link rel="preload" href="../assets/fonts/PlayfairDisplayVF.woff2" as="font" crossorigin="" type="font/woff2">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<link rel="icon" href="../assets/favicon.svg">
+<title>Color Grading Tropical Footage: From Overexposed Bali Beaches to Cinematic Gold | Holiday Video Camera</title>
+<meta name="description" content="Tropical light is the hardest light to grade. This is the workflow that takes raw 4K footage shot in harsh equatorial sun and turns it into the warm, cinematic look you see in travel films — without the orange-and-teal cliché.">
+<meta name="author" content="Dawid Millennium">
+<meta name="theme-color" content="#FBF7EA">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://dawidmillenium-design.github.io/seohobbyexpertcss/pages/color-grading-tropical-footage.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Holiday Video Camera">
+<meta property="og:title" content="Color Grading Tropical Footage: From Overexposed Bali Beaches to Cinematic Gold">
+<meta property="og:description" content="Tropical light is the hardest light to grade. This is the workflow that takes raw 4K footage shot in harsh equatorial sun and turns it into the warm, cinematic look you see in travel films — without the orange-and-teal cliché.">
+<meta property="og:url" content="https://dawidmillenium-design.github.io/seohobbyexpertcss/pages/color-grading-tropical-footage.html">
+<meta property="article:published_time" content="2026-08-06T09:00:00+00:00">
+<meta property="article:modified_time" content="2026-08-06T09:00:00+00:00">
+<meta property="article:author" content="Dawid Millennium">
+<meta property="article:section" content="Editing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Color Grading Tropical Footage: From Overexposed Bali Beaches to Cinematic Gold">
+<meta name="twitter:description" content="Tropical light is the hardest light to grade. This is the workflow that takes raw 4K footage shot in harsh equatorial sun and turns it into the warm, cinematic look you see in travel films — without the orange-and-teal cliché.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Color Grading Tropical Footage: From Overexposed Bali Beaches to Cinematic Gold",
+  "description": "Tropical light is the hardest light to grade. This is the workflow that takes raw 4K footage shot in harsh equatorial sun and turns it into the warm, cinematic look you see in travel films \u2014 without the orange-and-teal clich\u00e9.",
+  "datePublished": "2026-08-06",
+  "dateModified": "2026-08-06",
+  "author": {
+    "@type": "Person",
+    "name": "Dawid Millennium"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Holiday Video Camera"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://dawidmillenium-design.github.io/seohobbyexpertcss/pages/color-grading-tropical-footage.html"
+  },
+  "articleSection": "Editing",
+  "inLanguage": "en"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://dawidmillenium-design.github.io/seohobbyexpertcss/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Articles",
+      "item": "https://dawidmillenium-design.github.io/seohobbyexpertcss/#new-posts"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Color Grading Tropical Footage: From Overexposed Bali Beaches to Cinematic Gold",
+      "item": "https://dawidmillenium-design.github.io/seohobbyexpertcss/pages/color-grading-tropical-footage.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need to shoot in log to grade tropical footage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, if you want to grade it. Rec.709 and other baked-in profiles do not have the dynamic range to recover blown tropical highlights or to push contrast without introducing banding. If you shoot Rec.709, you can still color correct (white balance, exposure) but you cannot really color grade \u2014 the file does not contain the information a grade requires. HLG is a middle ground that gives you some grading flexibility without the full log workflow."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What LUT should I use for tropical footage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "None, as a starting point. LUTs are designed for specific cameras and specific exposure conditions, and applying a generic 'tropical' LUT to your footage will almost certainly produce the clich\u00e9 looks described above. Learn to grade manually first. Once you understand the principles, you can build your own LUT for your specific camera and shooting style, which is far more useful than any commercial LUT."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I match grades across clips shot at different times of day?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use a reference clip and match to it. Pick a clip that represents the look you want, grade it fully, then use the 'shot match' feature in DaVinci Resolve (or the equivalent in your NLE) to apply a matching grade to other clips. The match will not be perfect \u2014 different clips have different exposure and color \u2014 but it gets you 80% of the way there. The remaining 20% is manual adjustment, clip by clip, using the scopes as your reference."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I grade tropical footage on a phone or tablet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, but with limitations. LumaFusion on iPad has decent color tools and is workable for social-media-length content. CapCut on phone has basic color correction but is not suitable for serious grading. The issue is not the processing power but the screen \u2014 phone and tablet screens are not color-accurate enough for critical grading. If you must grade on a tablet, calibrate the screen first with a colorimeter, and accept that the results will be approximate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long should a grade take per clip?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a single clip, four to ten minutes is typical for a finished grade. For a full edit with many clips, plan to spend about 30% of your total editing time on color. If you are spending more than ten minutes per clip on average, you are over-grading \u2014 either the footage is bad (reshoot if possible) or you are second-guessing decisions that should be made once and moved on from. Done is better than perfect."
+      }
+    }
+  ]
+}
+</script>
+<style>
+@font-face {
+  font-family: 'Geist';
+  src: url('../assets/fonts/GeistVF.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('../assets/fonts/GeistMonoVF.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('../assets/fonts/PlayfairDisplayVF.woff2') format('woff2');
+  font-weight: 400 900;
+  font-display: swap;
+}
+body { font-family: 'Geist', ui-sans-serif, system-ui, -apple-system, sans-serif; }
+.font-serif { font-family: 'Playfair Display', ui-serif, Georgia, serif; }
+.font-mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+/* Article hero */
+.article-hero { padding: 3rem 0 2rem; border-bottom: 1px solid #ece2cd; }
+.crumbs { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #8a7a5f; }
+.crumbs a { color: #8a7a5f; text-decoration: none; transition: color .15s; }
+.crumbs a:hover { color: #2a2520; }
+.crumbs span.sep { margin: 0 0.5rem; opacity: 0.5; }
+.kicker {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.35rem 0.85rem; border-radius: 999px;
+  border: 1px solid #e0d4b8; background: #fff;
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.18em;
+  text-transform: uppercase; color: #8a6d3b;
+}
+.kicker::before {
+  content: ""; width: 6px; height: 6px; border-radius: 50%;
+  background: #9a3a2a; display: inline-block;
+}
+.article-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  font-weight: 800; line-height: 1.08; letter-spacing: -0.02em;
+  color: #2a2520; margin: 1.25rem 0 1rem;
+}
+.standfirst {
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  line-height: 1.55; color: #5a4f42; max-width: 42rem;
+}
+.meta-row {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem;
+  margin-top: 1.5rem; font-size: 0.85rem; color: #6b5d4f;
+}
+.meta-row .dot { width: 3px; height: 3px; border-radius: 50%; background: #b3a589; }
+.meta-row strong { color: #2a2520; font-weight: 600; }
+
+/* Article body */
+.article-body { padding: 3rem 0 4rem; }
+.prose { max-width: 44rem; }
+.prose p {
+  font-size: 1.075rem; line-height: 1.78; color: #2a2520;
+  margin: 0 0 1.4rem;
+}
+.prose p.intro {
+  font-size: 1.2rem; line-height: 1.65; color: #4a423a;
+  font-weight: 500; border-left: 3px solid #8a6d3b; padding-left: 1.2rem;
+  margin-bottom: 2rem;
+}
+.prose h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.85rem; font-weight: 700; line-height: 1.2;
+  color: #2a2520; margin: 2.5rem 0 1rem;
+  scroll-margin-top: 5rem;
+}
+.prose h3 {
+  font-size: 1.25rem; font-weight: 700; color: #2a2520;
+  margin: 2rem 0 0.8rem;
+}
+.prose a { color: #8a6d3b; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.prose a:hover { color: #2a2520; }
+.prose strong { color: #2a2520; font-weight: 600; }
+.prose ul, .prose ol { margin: 0 0 1.4rem 1.5rem; }
+.prose li { font-size: 1.075rem; line-height: 1.7; color: #2a2520; margin-bottom: 0.5rem; }
+.prose blockquote {
+  border-left: 3px solid #8a6d3b; background: #f4ead7;
+  padding: 1rem 1.4rem; margin: 1.8rem 0;
+  font-style: italic; color: #4a423a; font-size: 1.1rem;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Takeaways box */
+.takeaways {
+  background: #f4ead7; border: 1px solid #e0d4b8; border-radius: 12px;
+  padding: 1.5rem 1.75rem; margin: 0 0 2.5rem;
+}
+.takeaways h2 {
+  font-family: 'Playfair Display', serif; font-size: 1.25rem; font-weight: 700;
+  color: #2a2520; margin: 0 0 0.75rem;
+  display: flex; align-items: center; gap: 0.5rem;
+}
+.takeaways h2::before {
+  content: ""; width: 24px; height: 2px; background: #8a6d3b;
+}
+.takeaways ul { list-style: none; margin: 0; padding: 0; }
+.takeaways li {
+  font-size: 0.98rem; line-height: 1.6; color: #4a423a;
+  padding: 0.4rem 0 0.4rem 1.5rem; position: relative;
+  border-bottom: 1px dashed #d9cdb8;
+}
+.takeaways li:last-child { border-bottom: none; }
+.takeaways li::before {
+  content: "→"; position: absolute; left: 0; top: 0.4rem;
+  color: #8a6d3b; font-weight: 700;
+}
+
+/* Table of contents */
+.toc {
+  background: #fff; border: 1px solid #ece2cd; border-radius: 12px;
+  padding: 1.25rem 1.5rem; margin: 0 0 2.5rem;
+}
+.toc h3 {
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.15em;
+  text-transform: uppercase; color: #8a7a5f; margin: 0 0 0.75rem;
+}
+.toc ul { list-style: none; margin: 0; padding: 0; }
+.toc li { padding: 0.3rem 0; }
+.toc a {
+  color: #2a2520; text-decoration: none; font-size: 0.95rem;
+  font-weight: 500; transition: color .15s;
+  display: flex; align-items: center; gap: 0.5rem;
+}
+.toc a::before {
+  content: ""; width: 14px; height: 1px; background: #b3a589;
+}
+.toc a:hover { color: #8a6d3b; }
+
+/* FAQ */
+.faq-section { margin: 3rem 0 0; padding-top: 2rem; border-top: 2px solid #ece2cd; }
+.faq-section h2 {
+  font-family: 'Playfair Display', serif; font-size: 1.85rem; font-weight: 700;
+  color: #2a2520; margin: 0 0 1.5rem;
+}
+.faq-item { padding: 1.2rem 0; border-bottom: 1px solid #ece2cd; }
+.faq-item:last-child { border-bottom: none; }
+.faq-item h3 {
+  font-size: 1.05rem; font-weight: 600; color: #2a2520;
+  margin: 0 0 0.5rem; display: flex; gap: 0.6rem; align-items: flex-start;
+}
+.faq-item h3::before {
+  content: "Q"; flex-shrink: 0; width: 22px; height: 22px;
+  border-radius: 50%; background: #2a2520; color: #f4ead7;
+  font-size: 0.7rem; font-weight: 700; display: grid; place-items: center;
+  font-family: 'Geist Mono', monospace;
+}
+.faq-item p { font-size: 0.98rem; line-height: 1.7; color: #4a423a; margin: 0 0 0 2rem; }
+
+/* End mark */
+.endmark {
+  width: 60px; height: 6px; background: #2a2520; margin: 3rem 0 0;
+  border-radius: 2px; position: relative;
+}
+.endmark::after {
+  content: ""; position: absolute; left: 50%; top: -3px; transform: translateX(-50%);
+  width: 12px; height: 12px; border-radius: 50%; background: #9a3a2a;
+}
+
+/* Author box */
+.author-box {
+  display: flex; gap: 1.25rem; align-items: flex-start;
+  background: #f4ead7; border: 1px solid #e0d4b8; border-radius: 14px;
+  padding: 1.5rem 1.75rem; margin: 2.5rem 0;
+}
+.author-avatar {
+  flex-shrink: 0; width: 56px; height: 56px; border-radius: 50%;
+  background: linear-gradient(135deg, #2a2520, #4a423a); color: #f4ead7;
+  display: grid; place-items: center; font-family: 'Playfair Display', serif;
+  font-size: 1.5rem; font-weight: 700; position: relative;
+}
+.author-avatar::after {
+  content: ""; position: absolute; bottom: -2px; right: -2px;
+  width: 16px; height: 16px; border-radius: 50%; background: #9a3a2a;
+  border: 2px solid #f4ead7;
+}
+.author-info h3 { font-size: 1.1rem; font-weight: 700; color: #2a2520; margin: 0 0 0.2rem; }
+.author-info .credentials {
+  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase; color: #8a6d3b; display: block; margin-bottom: 0.5rem;
+}
+.author-info p { font-size: 0.95rem; line-height: 1.6; color: #4a423a; margin: 0 0 0.5rem; }
+.author-info a { font-size: 0.9rem; color: #2a2520; font-weight: 600; text-decoration: none; }
+.author-info a:hover { color: #8a6d3b; }
+
+/* Related articles */
+.related-block { margin: 2.5rem 0 0; padding-top: 2rem; border-top: 2px solid #ece2cd; }
+.related-block .label {
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.15em;
+  text-transform: uppercase; color: #8a7a5f; display: block; margin-bottom: 1rem;
+}
+.related-grid { display: grid; grid-template-columns: 1fr; gap: 0.8rem; }
+@media (min-width: 640px) { .related-grid { grid-template-columns: 1fr 1fr; } }
+.related-card {
+  display: block; padding: 1rem 1.2rem; border: 1px solid #ece2cd;
+  border-radius: 10px; text-decoration: none; transition: all .15s;
+  background: #fff;
+}
+.related-card:hover { border-color: #8a6d3b; background: #f4ead7; transform: translateY(-1px); }
+.related-card .cat {
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: #8a6d3b; display: block; margin-bottom: 0.35rem;
+}
+.related-card .t { font-size: 0.98rem; font-weight: 600; color: #2a2520; line-height: 1.35; }
+.related-card .arrow { color: #8a6d3b; font-weight: 700; margin-left: 0.4rem; }
+
+/* Callout */
+.callout {
+  background: #fff; border: 1px solid #ece2cd; border-left: 4px solid #9a3a2a;
+  border-radius: 8px; padding: 1.2rem 1.4rem; margin: 1.8rem 0;
+}
+.callout .label {
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.15em;
+  text-transform: uppercase; color: #9a3a2a; display: block; margin-bottom: 0.4rem;
+}
+.callout p { font-size: 0.98rem; line-height: 1.65; color: #2a2520; margin: 0; }
+
+/* Specs table */
+.spec-table {
+  width: 100%; border-collapse: collapse; margin: 1.5rem 0;
+  font-size: 0.92rem; background: #fff; border-radius: 10px; overflow: hidden;
+  border: 1px solid #ece2cd;
+}
+.spec-table th, .spec-table td {
+  padding: 0.7rem 1rem; text-align: left; border-bottom: 1px solid #ece2cd;
+}
+.spec-table th {
+  background: #f4ead7; font-weight: 700; color: #2a2520;
+  font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase;
+}
+.spec-table tr:last-child td { border-bottom: none; }
+.spec-table td code {
+  font-family: 'Geist Mono', monospace; font-size: 0.85rem;
+  background: #f4ead7; padding: 0.15rem 0.4rem; border-radius: 4px; color: #8a6d3b;
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid #ece2cd; background: #f4ead7;
+  padding: 2.5rem 0; margin-top: auto;
+}
+.footer-grid {
+  display: grid; grid-template-columns: 1fr; gap: 2rem;
+  max-width: 80rem; margin: 0 auto; padding: 0 1rem;
+}
+@media (min-width: 768px) { .footer-grid { grid-template-columns: 2fr 1fr 1fr 1fr; } }
+.footer-brand .wordmark {
+  font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.1rem;
+  color: #2a2520; display: flex; align-items: center; gap: 0.5rem;
+}
+.footer-brand .wordmark .badge {
+  width: 28px; height: 28px; border-radius: 6px; background: #2a2520;
+  color: #f4ead7; display: grid; place-items: center; font-size: 0.85rem;
+}
+.footer-brand p {
+  font-size: 0.88rem; line-height: 1.6; color: #6b5d4f; margin: 0.75rem 0 0; max-width: 24rem;
+}
+.footer-col h4 {
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: #2a2520; margin: 0 0 0.75rem;
+}
+.footer-col ul { list-style: none; margin: 0; padding: 0; }
+.footer-col li { padding: 0.25rem 0; }
+.footer-col a {
+  font-size: 0.88rem; color: #6b5d4f; text-decoration: none; transition: color .15s;
+}
+.footer-col a:hover { color: #2a2520; }
+.footer-bottom {
+  max-width: 80rem; margin: 2rem auto 0; padding: 1.5rem 1rem 0;
+  border-top: 1px solid #e0d4b8; font-size: 0.82rem; color: #8a7a5f;
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem;
+}
+</style>
+</head>
+<body class="antialiased">
+<div class="flex min-h-screen flex-col bg-[#FBF7EA] text-[#2a2520]">
+<header class="sticky top-0 z-40 border-b border-[#ece2cd] bg-[#FBF7EA]/85 backdrop-blur-md">
+  <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+    <a href="../index.html" class="flex items-center gap-2.5">
+      <span class="relative flex h-9 w-9 items-center justify-center rounded-lg bg-[#2a2520] text-[#f4ead7]">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 8-6 4 6 4V8Z"></path><rect width="14" height="12" x="2" y="6" rx="2" ry="2"></rect></svg>
+      </span>
+      <span class="flex flex-col leading-none">
+        <span class="font-serif text-lg font-bold tracking-tight">Holiday Video Camera</span>
+        <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8a7a5f]">by Dawid</span>
+      </span>
+    </a>
+    <nav class="hidden items-center gap-6 text-sm font-medium text-[#6b5d4f] sm:flex" aria-label="Primary">
+      <a href="../index.html" class="transition-colors hover:text-[#2a2520]">Home</a>
+      <a href="../index.html#new-posts" class="transition-colors hover:text-[#2a2520]">Articles</a>
+      <a href="../index.html#library" class="transition-colors hover:text-[#2a2520]">Library</a>
+      <a href="../index.html#categories" class="transition-colors hover:text-[#2a2520]">Categories</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="flex-1">
+  <article>
+    <header class="article-hero">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep">/</span><a href="../index.html#new-posts">Articles</a><span class="sep">/</span><span aria-current="page">Color Grading Tropical Footage: From Overexposed Bali Beaches to Cinematic Gold</span></nav>
+        <div class="mt-4">
+          <span class="kicker">Editing</span>
+        </div>
+        <h1 class="article-title">Color Grading Tropical Footage: From Overexposed Bali Beaches to Cinematic Gold</h1>
+        <p class="standfirst">Tropical light is the hardest light to grade. This is the workflow that takes raw 4K footage shot in harsh equatorial sun and turns it into the warm, cinematic look you see in travel films — without the orange-and-teal cliché.</p>
+        <div class="meta-row">
+          <span>By <strong>Dawid Millennium</strong></span>
+          <span class="dot"></span>
+          <span><time datetime="2026-08-06">6 August 2026</time></span>
+          <span class="dot"></span>
+          <span>14 min read</span>
+        </div>
+      </div>
+    </header>
+    <div class="article-body">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6">
+        <div class="prose">
+          <div class="takeaways"><h2>In short</h2><ul><li>Shoot flat or log profile in the tropics — HLG and Rec.709 baked-in footage cannot recover blown tropical highlights, no matter how good your grade is.</li>
+<li>The biggest mistake is warming the image — tropical footage is already too warm from equatorial sun. Cool it slightly in the midtones first.</li>
+<li>Skin tones are the reference point: if skin looks right, the rest of the grade works. If skin looks wrong, nothing else matters.</li>
+<li>Avoid the orange-and-teal cliché — tropical footage is naturally orange (sand, sunset, warm light) and needs complementary greens or cyans, not forced teal shadows.</li>
+<li>A 5% desaturation of blues and a 5% saturation boost of oranges creates the tropical golden look without looking like an Instagram filter.</li></ul></div>
+          <nav class="toc" aria-label="On this page"><h3>On this page</h3><ul><li><a href="#why-tropical-footage-is-hard">Why tropical footage is hard</a></li>
+<li><a href="#shooting-for-gradeable-footage">Shooting for gradeable footage</a></li>
+<li><a href="#the-five-step-workflow">The five-step workflow</a></li>
+<li><a href="#fixing-blown-highlights">Fixing blown highlights</a></li>
+<li><a href="#skin-tones-the-reference-point">Skin tones: the reference point</a></li>
+<li><a href="#the-tropical-clichés-to-avoid">The tropical clichés to avoid</a></li>
+<li><a href="#a-worked-example">A worked example</a></li></ul></nav>
+          
+<p class="intro">Tropical light is unforgiving. The sun is high, the contrast is brutal, the highlights blow out, the shadows crush, and the colors that looked gorgeous to your eye look harsh and over-saturated on the timeline. This guide is the color grading workflow I have refined across shoots in Bali, Thailand, the Maldives, and Zanzibar — the workflow that takes raw equatorial footage and turns it into the warm, cinematic look that travel films are known for.</p>
+
+<p>Color grading tropical footage is not about applying a preset. It is about correcting the specific problems that tropical light creates — clipped highlights, crushed shadows, oversaturated cyans, undersaturated skin tones — and then enhancing what is good about the image. The workflow below is the one I use in DaVinci Resolve, but the same principles apply in Premiere Pro, Final Cut Pro, or any NLE with proper color tools. The specific node structure matters less than the order of operations and the principles behind each step.</p>
+
+<h2 id="why-tropical-footage-is-hard">Why tropical footage is hard</h2>
+
+<p>Tropical light is hard for three reasons. First, the sun is high — much higher than in temperate latitudes — which means light comes from directly overhead at midday, creating deep shadows under hats, eyebrows, and chins, and blowing out anything facing up. Second, the air is clear — there is less atmospheric haze than in temperate zones, which means colors are more saturated and contrast is higher. Third, the reflective surfaces — white sand, turquoise water, light-colored architecture — bounce light back up into shadows, which sounds helpful but actually creates confusing double-lighting that is hard to balance.</p>
+
+<p>The result is footage that looks great in the viewfinder and terrible on the timeline. The viewfinder is small, low-resolution, and outdoors — which means you cannot see blown highlights, crushed shadows, or color casts. The timeline is large, high-resolution, and indoors — which means you see everything that is wrong. The first time you dump tropical footage into an NLE, you will be tempted to apply a heavy LUT and hope. Do not. The LUT will make things worse, because LUTs are designed for footage shot under controlled conditions, and tropical footage is the opposite of controlled.</p>
+
+<p>The other reason tropical footage is hard is psychological. You were there. You remember the colors as warm, saturated, and beautiful. The footage looks cool, flat, and lifeless by comparison. The temptation is to push the grade toward what you remember, which is almost always warmer and more saturated than what the camera actually captured. This is the trap that produces the over-graded, orange-and-teal tropical look that everyone complains about. The camera saw what was there. Trust it, and grade toward what is actually in the file, not what your memory insists on.</p>
+
+<h2 id="shooting-for-gradeable-footage">Shooting for gradeable footage</h2>
+
+<p>Color grading starts before the camera rolls. If you shoot in a baked-in profile — Rec.709, Standard, Vivid, or any of the in-camera "looks" — your tropical footage will not be gradeable, because the highlights will be permanently clipped and the shadows permanently crushed. You need to shoot in a flat or log profile: S-Log3 on Sony, V-Log on Panasonic, N-Log on Nikon, F-Log on Fujifilm, D-Log on DJI. These profiles preserve dynamic range at the cost of looking flat and grey in the viewfinder, which is exactly what you want.</p>
+
+<p>The reason this matters more in the tropics than elsewhere is dynamic range. Tropical scenes routinely span 14–16 stops of light from deep shadow to blown highlight. Most camera sensors capture 11–13 stops in a baked-in profile, 13–15 stops in a log profile. The math is unforgiving: a baked-in profile will clip 3–5 stops of the scene, permanently destroying detail in either highlights or shadows or both. A log profile will clip 1–3 stops, which is recoverable in grading if you exposed correctly.</p>
+
+<p>Correct exposure in tropical light means exposing for the highlights, not the shadows. The instinct is to expose for the face, which leaves highlights blown. The right approach is to expose so that the brightest part of the scene — sand, water, sky — is just below clipping. In a log profile, this often means the image looks dark in the viewfinder. Trust the histogram, not the viewfinder. The highlights contain information you cannot recover; the shadows contain noise you can manage.</p>
+
+<table class="spec-table">
+  <thead><tr><th>Profile</th><th>Dynamic range</th><th>Gradeable?</th><th>Use case</th></tr></thead>
+  <tbody>
+    <tr><td>Rec.709 / Standard</td><td>~10 stops</td><td>No</td><td>Quick social posts only</td></tr>
+    <tr><td>HLG (Hybrid Log-Gamma)</td><td>~12 stops</td><td>Limited</td><td> HDR delivery without full grade</td></tr>
+    <tr><td>S-Log3 / V-Log / F-Log</td><td>~14 stops</td><td>Yes</td><td>Any footage you intend to color grade</td></tr>
+    <tr><td>RAW (BRAW, ProRes RAW)</td><td>~15+ stops</td><td>Fully</td><td>Professional work; large file sizes</td></tr>
+  </tbody>
+</table>
+
+<h2 id="the-five-step-workflow">The five-step workflow</h2>
+
+<p>The grading workflow I use for tropical footage has five steps, in this order: correction, balance, contrast, color, finish. The order matters. Doing color before contrast, or contrast before balance, produces worse results with more effort. Follow the order, and each step is small and obvious.</p>
+
+<p><strong>Step 1: Correction.</strong> Set white balance and exposure using the scopes, not your eye. Use the waveform monitor to set exposure so that nothing is clipped above 100 IRE or crushed below 0 IRE. Use the vectorscope to set white balance so that white objects (sand, clouds, white clothing) fall on the neutral axis. This step is not creative — it is technical. The goal is to make the footage look like what the camera actually saw, with no creative interpretation. If you skip this step, every subsequent step builds on a wrong foundation.</p>
+
+<p><strong>Step 2: Balance.</strong> Balance the shadows, midtones, and highlights using the color wheels. In tropical footage, the highlights are usually too warm (because of the high sun) and the shadows are usually too cool (because of blue sky fill). Pull the highlights slightly toward blue/cyan and the shadows slightly toward orange/red. The goal is not to make the image warm or cool overall — it is to make the tonal ranges internally consistent, so that a color cast in one range does not contaminate the others.</p>
+
+<p><strong>Step 3: Contrast.</strong> Add contrast using curves, not the contrast slider. The contrast slider is a crude tool that crushes shadows and blows highlights simultaneously. Curves let you add contrast in the midtones while preserving highlight and shadow detail — which is exactly what tropical footage needs, because the midtones are where skin and most subject matter live. A gentle S-curve, with the shadow point pulled down about 5–10 IRE and the highlight point pushed up about 5–10 IRE, is usually enough. The image should look more "punchy" but should not look HDR.</p>
+
+<p><strong>Step 4: Color.</strong> This is where the creative grade happens. The goal is to enhance the natural color palette of the tropics — warm sand, turquoise water, green vegetation, golden light — without pushing it into cliché. The two adjustments I make most often are: a slight desaturation of blues (which are oversaturated in tropical footage due to the clear air) and a slight saturation boost of oranges and yellows (which gives the golden-hour warmth without warming the whole image). Both adjustments are small — 5% to 10% — and they are made with the hue vs. saturation curve, not with a global saturation slider.</p>
+
+<p><strong>Step 5: Finish.</strong> Add a subtle film grain (3–5% strength, 35mm preset), a slight vignette (0.5–1 stop darkening at the corners), and a final sharpening pass (80–120 on the default sharpening, applied to midtones only). These three steps add the polish that makes the footage look finished rather than graded. Skip them and the footage looks "digital." Include them and it looks like film. The key word is subtle — if you can see the grain, the vignette, or the sharpening, you have used too much.</p>
+
+<h2 id="fixing-blown-highlights">Fixing blown highlights</h2>
+
+<p>Tropical footage will have blown highlights. White sand, sun glinting off water, the sky near the horizon — all of these will clip even in a log profile, because the dynamic range of the scene exceeds what any camera can capture. The question is not whether you have blown highlights but what to do about them.</p>
+
+<p>The first option is to accept them. A small area of pure white in a tropical scene is not a defect — it is what tropical light actually does. Trying to recover detail that is not there produces grey, muddy highlights that look worse than clean clipping. If the clipped area is small (under 5% of the frame) and is in a natural place (the sun's reflection on water, the brightest part of the sky), leave it alone.</p>
+
+<p>The second option is to soften the transition between clipped and non-clipped areas. A hard edge between pure white and the rest of the image is what looks amateur. A soft transition, where the clipped area fades gradually into the surrounding detail, looks like film. Use a highlight rolloff — a curve adjustment that compresses the top 10 IRE of the image rather than clipping it sharply. Most log profiles have a built-in highlight rolloff when converted to Rec.709, but adding a manual one in the grade gives you more control.</p>
+
+<p>The third option, for severely clipped highlights, is to replace them with a sky replacement or a gradient. This is more work and is appropriate only when the clipped area is large enough to be distracting. The technique is to mask the clipped area, replace it with a sky gradient or a still image captured at the same location, and blend the edges. Done well, this is invisible. Done poorly, it is obvious. Practice on test footage before trying it on a real project.</p>
+
+<h2 id="skin-tones-the-reference-point">Skin tones: the reference point</h2>
+
+<p>Skin tones are the reference point for any color grade, but they are especially important in tropical footage because tropical light does weird things to skin. High sun creates deep shadows under eyes and chins. Reflected light from sand and water creates a greenish or bluish cast on the shadow side of faces. Sweat highlights blow out. The combination can make skin look anything from mildly off to actively unwell, and viewers notice — even if they cannot articulate why.</p>
+
+<p>The fix is to use the vectorscope and the skin tone line. The vectorscope has a line running from the center to the upper-left at about 11 o'clock — this is the IRE line for skin tones, regardless of ethnicity. Healthy skin falls along this line. If your skin tones are off the line, pull them back toward it using a hue vs. hue curve targeted at the skin tone range. The adjustment is usually small — 5–10 degrees of hue shift — but it makes a visible difference.</p>
+
+<p>The other skin tone fix is to lift the shadows on faces using a power window. Draw a soft oval around the face, lift the shadow wheel by 5–10 IRE, and add a slight warmth (toward orange) of about 5–10 points. This fills in the deep shadows created by overhead sun and makes the face look like it was shot in softer light. The goal is not to eliminate the shadows — that looks artificial — but to lift them enough that the face reads as a face rather than as a collection of dark shapes.</p>
+
+<h2 id="the-tropical-clichés-to-avoid">The tropical clichés to avoid</h2>
+
+<p>There are three tropical grading clichés that will immediately date your footage and mark it as amateur. The first is the orange-and-teal look — warm highlights, cool shadows, applied as a global LUT. This look was popularized by Hollywood films in the 2010s and has been overused in travel videography ever since. Tropical footage is naturally orange (sand, sunset, warm light), and forcing teal into the shadows makes the image look artificial. If you want complementary colors, use the natural greens of vegetation or the cyans of water, not forced teal.</p>
+
+<p>The second cliché is the "Bali fade" — a heavy warm fade applied to the shadows that gives everything a hazy, dreamlike quality. This was a popular Instagram filter around 2018–2020 and has migrated into video. The problem is that it destroys shadow detail and makes footage look like it was shot through a dirty window. If you want a soft, dreamy look, achieve it in-camera with a diffusion filter (a Tiffen Black Pro-Mist 1/8 or 1/4) rather than in post. The in-camera version preserves detail; the post version does not.</p>
+
+<p>The third cliché is the over-saturated turquoise water look — pushing the saturation of cyans and blues until the water glows like a video game. Real tropical water is beautiful, but it is not that saturated. Pushing the saturation past about 120% makes the image look fake and makes everything else in the frame — skin, sand, vegetation — look wrong by comparison. If you want to enhance water color, do it with a hue vs. saturation curve targeted at the specific cyan range of the water, not with a global saturation boost.</p>
+
+<div class="callout">
+  <span class="label">Test for cliché</span>
+  <p>If you can describe your grade in one word — "warm," "teal," "faded," "vibrant" — you have overdone it. A good grade is described in sentences, not words. "The sand reads warm, the water is slightly desaturated to keep focus on the subject, the skin tones are neutral." That is a description of a grade that respects the footage.</p>
+</div>
+
+<h2 id="a-worked-example">A worked example</h2>
+
+<p>Here is the grade I applied to a recent Bali beach clip — shot on Sony A7S III in S-Log3, exposed for the sand (which put skin tones in shadow), at 4pm in November. The raw clip looked flat, slightly green (from reflected vegetation), with blown highlights on the sand and crushed shadows on the subject's face. The grade took about four minutes per clip and produced a warm, cinematic look that did not scream "graded."</p>
+
+<p>Node 1 (correction): White balance 5200K (down from 5600K auto), exposure +0.7 stops to lift the subject, tint +5 toward magenta to offset the green cast. Node 2 (balance): Highlights pulled 8 points toward cyan, shadows pulled 8 points toward red, midtones neutral. Node 3 (contrast): S-curve with shadow point at 8 IRE, highlight point at 92 IRE, midtone contrast +15. Node 4 (color): Hue vs. saturation — blues desaturated 8%, oranges saturated 6%. Hue vs. hue — cyans shifted 5 degrees toward blue (to clean up water color). Node 5 (skin): Power window on face, shadow lift +8 IRE, warmth +5 toward orange. Node 6 (finish): Film grain 4%, vignette -0.7 stops, sharpening 100 on midtones only.</p>
+
+<p>The result is a clip that looks like late afternoon in Bali — warm without being orange, the water is turquoise without glowing, the skin reads as skin, and the sand is bright without being blown. It does not look "graded." It looks like what the location actually looked like, which is the goal. Anything more than this, and you are imposing a look on the footage rather than revealing what is already there.</p>
+
+          <div class="faq-section"><h2>Frequently asked questions</h2><div class="faq-item"><h3>Do I need to shoot in log to grade tropical footage?</h3><p>Yes, if you want to grade it. Rec.709 and other baked-in profiles do not have the dynamic range to recover blown tropical highlights or to push contrast without introducing banding. If you shoot Rec.709, you can still color correct (white balance, exposure) but you cannot really color grade — the file does not contain the information a grade requires. HLG is a middle ground that gives you some grading flexibility without the full log workflow.</p></div>
+<div class="faq-item"><h3>What LUT should I use for tropical footage?</h3><p>None, as a starting point. LUTs are designed for specific cameras and specific exposure conditions, and applying a generic &#x27;tropical&#x27; LUT to your footage will almost certainly produce the cliché looks described above. Learn to grade manually first. Once you understand the principles, you can build your own LUT for your specific camera and shooting style, which is far more useful than any commercial LUT.</p></div>
+<div class="faq-item"><h3>How do I match grades across clips shot at different times of day?</h3><p>Use a reference clip and match to it. Pick a clip that represents the look you want, grade it fully, then use the &#x27;shot match&#x27; feature in DaVinci Resolve (or the equivalent in your NLE) to apply a matching grade to other clips. The match will not be perfect — different clips have different exposure and color — but it gets you 80% of the way there. The remaining 20% is manual adjustment, clip by clip, using the scopes as your reference.</p></div>
+<div class="faq-item"><h3>Can I grade tropical footage on a phone or tablet?</h3><p>Yes, but with limitations. LumaFusion on iPad has decent color tools and is workable for social-media-length content. CapCut on phone has basic color correction but is not suitable for serious grading. The issue is not the processing power but the screen — phone and tablet screens are not color-accurate enough for critical grading. If you must grade on a tablet, calibrate the screen first with a colorimeter, and accept that the results will be approximate.</p></div>
+<div class="faq-item"><h3>How long should a grade take per clip?</h3><p>For a single clip, four to ten minutes is typical for a finished grade. For a full edit with many clips, plan to spend about 30% of your total editing time on color. If you are spending more than ten minutes per clip on average, you are over-grading — either the footage is bad (reshoot if possible) or you are second-guessing decisions that should be made once and moved on from. Done is better than perfect.</p></div></div>
+          <div class="endmark" aria-hidden="true"></div>
+        </div>
+        <aside class="author-box" aria-label="About the author">
+  <div class="author-avatar">D</div>
+  <div class="author-info">
+    <h3>Dawid Millennium</h3>
+    <span class="credentials">Travel videographer · 50+ cameras field-tested</span>
+    <p>Former pro photographer turned travel videographer. Dawid has tested 50+ cameras across 12 countries and filmed 1,200+ clips for these reviews — every recommendation here was shot on real trips, not in a lab.</p>
+    <a href="../index.html">More about the testing →</a>
+  </div>
+</aside>
+        <nav class="related-block" aria-label="Related articles"><span class="label"><strong>Related reading</strong></span><div class="related-grid"><a class="related-card" href="30-second-travel-reel.html"><span class="cat">Editing</span><span class="t">The 30-Second Travel Reel: Editing Vertical Videos <span class="arrow">→</span></span></a>
+<a class="related-card" href="sound-design-travel-videos.html"><span class="cat">Editing</span><span class="t">Sound Design for Travel Videos: Capturing City Ambience <span class="arrow">→</span></span></a>
+<a class="related-card" href="iceland-aurora-filming-guide.html"><span class="cat">Destinations</span><span class="t">Filming Iceland: Aurora, Black Sand Beaches, and Subzero Gear <span class="arrow">→</span></span></a></div></nav>
+      </div>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="wordmark"><span class="badge">▶</span> Holiday Video Camera</span>
+      <p>Field-tested holiday videography guides, camera reviews, and editing tutorials — written by Dawid Millennium after 12 countries, 50+ cameras, and 1,200+ clips shot on real trips.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Sections</h4>
+      <ul>
+        <li><a href="../index.html#new-posts">Articles</a></li>
+        <li><a href="../index.html#library">CSS Library</a></li>
+        <li><a href="../index.html#categories">Categories</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="city-through-the-lens-50-interviews.html">City interviews</a></li>
+        <li><a href="iceland-aurora-filming-guide.html">Destinations</a></li>
+        <li><a href="solo-traveler-camera-kit.html">Gear guides</a></li>
+        <li><a href="color-grading-tropical-footage.html">Editing</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="../index.html">About Dawid</a></li>
+        <li><a href="../index.html">Contact</a></li>
+        <li><a href="../index.html">RSS</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Dawid Millennium · Holiday Video Camera</span>
+    <span>Built on the Frame CSS library</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
